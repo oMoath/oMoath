@@ -1,5 +1,3 @@
-<div align="center">
-
 <pre>
 　　　　　　　 　 　 　 ／: : : : : : : : : : : : : : : : : : : : : : : ＼
 　　　　　　 　 　 　 / : : : : : : : : : : : : : : : : : : : : : : : : : : : : .
@@ -24,12 +22,6 @@
 　　　　 〃///////｀ヽ　＼　 :. 　 ∧:::. |＼ﾉ ヽ　　　　＼:: ＼∧ i:|
 　　　　 {,////////////＼　 ::　.::: ∧:: |　 ＼人　　　:..:/＼:: ＼ﾉ′
 </pre>
-
-<br>
-
-[All repositories](https://github.com/oMoath?tab=repositories)
-
-</div>
 
 <h3 align="center">Projects</h3>
 
