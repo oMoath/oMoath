@@ -11,6 +11,8 @@
 | Project | About | Language |
 | :--- | :--- | :--- |
 | <a href="https://github.com/oMoath/instakit">instakit</a> | &mdash; | JavaScript |
-| <a href="https://github.com/oMoath/valorant-resolution-changer">Valorant resolution changer</a> | &mdash; | Rust |
+| <a href="https://github.com/oMoath/valorant-resolution-changer">Valorant resolution changer</a> | One-click display resolution switcher for Windows, built for stretched resolutions in Valorant.
+
+ | Rust |
 
 <!-- projects:end -->
