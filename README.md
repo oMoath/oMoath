@@ -11,5 +11,6 @@
 | Project | About | Language |
 | :--- | :--- | :--- |
 | <a href="https://github.com/oMoath/instakit">instakit</a> | &mdash; | JavaScript |
+| <a href="https://github.com/oMoath/valorant-resolution-changer">instakit</a> | &mdash; | Rust |
 
 <!-- projects:end -->
