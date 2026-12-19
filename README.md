@@ -10,7 +10,7 @@
 
 | Project | About | Language |
 | :--- | :--- | :--- |
-| <a href="https://github.com/oMoath/instakit">instakit</a> | &mdash; | JavaScript |
+| <a href="https://github.com/oMoath/instakit">instakit</a> | Loop saved audio, download photos and videos, and preview profile pictures on Instagram. Available for Chromium browsers, Firefox, or a userscript manager. | JavaScript |
 | <a href="https://github.com/oMoath/valorant-resolution-changer">Valorant resolution changer</a> | One-click display resolution switcher for Windows, built for stretched resolutions in Valorant.
 
  | Rust |
